@@ -164,7 +164,7 @@ function _addCard({
     const html = `
       <div class="paper-item" data-type=${type}>
         <div class="${type === 'arxiv' ? 'paper-thumb-arxiv' : 'paper-thumb'}">
-          <img src="${thumbSrc}" alt="thumbnail">
+          <img src="${thumbSrc}" alt="thumbnail" loading="lazy" decoding="async">
         </div>
         <div class="paper-content">
           <div class="paper-title">
