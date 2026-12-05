@@ -1,0 +1,3 @@
+# Keep local archive snapshots out of GitHub Pages builds.
+exclude:
+  - olds

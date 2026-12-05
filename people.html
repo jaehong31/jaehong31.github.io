@@ -5,10 +5,10 @@
     <meta http-equiv='cache-control' content='no-cache'> 
     <meta http-equiv='expires' content='0'> 
     <meta http-equiv='pragma' content='no-cache'>
-    <meta name="viewport" content="user-scalable=no,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650&display=swap" rel="stylesheet">
     
-    <title>Jaehong Yoon</title>
+    <title>Group | Jaehong Yoon</title>
     <script>
       // Check if the browser supports scrollRestoration
       if ('scrollRestoration' in history) {
@@ -27,13 +27,6 @@
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.bundle.min.js" integrity="sha384-3ziFidFTgxJXHMDttyPJKDuTlmxJlwbSkojudK/CkRqKDOmeSbN6KLrGdrBQnT2n" crossorigin="anonymous"></script>
-    <script language="javascript">
-      function show( elem ) {
-          var x=document.getElementById(elem);
-          if (x.style.display === "block") {x.style.display="none";}
-          else {x.style.display="block";}
-      }
-    </script>
     <script>
       $(function () {
         $('[data-toggle="tooltip"]').tooltip()
@@ -51,9 +44,9 @@
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
 
     <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/navbar.css">
-    <link rel="stylesheet" href="css/pages/people.css">
-    <script src="js/navbar.js" defer></script>
+    <link rel="stylesheet" href="css/navbar.css?v=20261029-cleanup">
+    <link rel="stylesheet" href="css/pages/people.css?v=20261029-cleanup">
+    <script src="js/navbar.js?v=20261029-cleanup" defer></script>
     <script src="js/footer.js" defer></script>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
@@ -69,7 +62,7 @@
   <a name="top_ppl"></a>
   <body>
     <div id="navbar"></div>
-    <script src="get_func.js"></script>
+    <script src="get_func.js?v=20261029-cleanup"></script>
     <div class="container"  style="padding-top:20px">
       <section class="people-section">
         <!-- Group Photo -->
@@ -124,37 +117,6 @@
         
         <hr class="intro-hr"> 
         <br><br>
-        <br><br>
-        <h3 class="people-title">Postdocs</h3>        
-        <div class="peopleGrid">        
-          <article class="personCard">
-            <img class="avatar" src="materials/students/yujin.JPG"/>
-            <div class="personBody">
-              <p class="note-std-nm">Yujin Choi</p>
-              <p class="note-std-bg">
-                <span>Ph.D., Seoul National University, 2026</span>
-                <span>B.S., Yonsei University, 2021</span>
-              
-                <span class="focus">Trustworthy AI, Generative AI</span>
-              </p>
-              <div class="links">
-                <a class="iconBtn" href="https://uzn36.github.io/"  target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
-                  </svg>
-                </a>
-                <a class="iconBtn" href="https://scholar.google.com/citations?user=3u0-O2sAAAAJ&hl=en" target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3z"></path>
-                    <path d="M4 12.6V16c0 2.8 3.6 5 8 5s8-2.2 8-5v-3.4l-8 4.3-8-4.3z"></path>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </article>            
-        </div>
-        <hr class="intro-hr"> 
-        <br>
         <h3 class="people-title">Ph.D. Students</h3>        
         <div class="peopleGrid">        
           <article class="personCard">
@@ -192,7 +154,7 @@
                 <span>M.S., HKUST-GZ, 2026</span>
                 <!-- <span>B.S., University of Science and Technology Beijing, 2024</span> -->
               
-                <span class="focus">Medical AI</span>
+                <span class="focus">Reinforcement Learning</span>
               </p>
               <div class="links">
                 <a class="iconBtn" href="https://yuxuanfanorion.github.io/"  target="_blank" rel="noopener">
@@ -412,6 +374,39 @@
         <!-- <p class="note" style="font-size:1em">&nbsp&nbsp• <b>Hong Phuc Pham</b>, <span class="note-intern-bg">Undergrad., Nanyang Technological University, from Fall 2025 (URECA)</span></p> -->
         <!-- <p class="note" style="font-size:1em">&nbsp&nbsp• <b>Murali Prithvi Teekaa</b>, <span class="note-intern-bg">Undergrad., Nanyang Technological University, from Fall 2025 (URECA)</span></p> -->
         <p class="note" style="font-size:1em">&nbsp&nbsp• <b>Mingchen Yang</b>, <span class="note-intern-bg">Undergrad., Nanyang Technological University, from Fall 2026 (URECA)</span></p>
+        <hr class="intro-hr">
+        <br>
+        <h3 class="people-title">Alumni</h3>
+        <h4 class="people-title" style="font-size:1.15rem">Postdocs</h4>
+        <div class="peopleGrid">
+          <article class="personCard">
+            <img class="avatar" src="materials/students/yujin.JPG" alt="Yujin Choi"/>
+            <div class="personBody">
+              <p class="note-std-nm">Yujin Choi</p>
+              <p class="note-std-bg">
+                <span>Postdoc at NTU Singapore (2026)</span>
+                <span><strong class="alumni-current-label">Current:</strong> Assistant Professor, Computer Science, Sejong University</span>
+                <!-- <span>Ph.D., Seoul National University, 2026</span>
+                <span>B.S., Yonsei University, 2021</span> -->
+
+                <!-- <span class="focus">Trustworthy AI, Generative AI</span> -->
+              </p>
+              <div class="links">
+                <a class="iconBtn" href="https://uzn36.github.io/"  target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                  </svg>
+                </a>
+                <a class="iconBtn" href="https://scholar.google.com/citations?user=3u0-O2sAAAAJ&hl=en" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3L1 9l11 6 9-4.9V17h2V9L12 3z"></path>
+                    <path d="M4 12.6V16c0 2.8 3.6 5 8 5s8-2.2 8-5v-3.4l-8 4.3-8-4.3z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
         <a name="openings"></a>
         <!-- <p class="note" style="font-size:1em">&nbsp&nbsp• <b>Changgyu Boo</b>, <span class="note-intern-bg">Undergrad., Korea University, From Winter 2026</span></p>         -->
       </section>

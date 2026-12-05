@@ -377,4 +377,7 @@ outline-offset: 2px;
           display: flex !important;
         }
       }
-    
+
+/* Match the content offset to the actual header height when controls wrap. */
+body { padding-top: calc(var(--navbar-height, 72px) + 12px); }
+[id] { scroll-margin-top: calc(var(--navbar-height, 72px) + 12px); }
