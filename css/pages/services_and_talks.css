@@ -4,9 +4,9 @@
     --svc-muted: rgba(17,17,17,0.62);
     --svc-border: rgba(17,17,17,0.10);
   
-    --svc-accent: #2f3a8c;      /* indigo */
-    --svc-lav: #a78bfa;         /* soft lavender */
-    --svc-chip: rgba(47,58,140,0.08);
+    --svc-accent: var(--site-accent);
+    --svc-accent-muted: var(--site-accent-muted);
+    --svc-chip: var(--nav-accent-soft);
   }
   
   .dark-mode{
@@ -14,9 +14,9 @@
     --svc-muted: rgba(255,255,255,0.72);
     --svc-border: rgba(255,255,255,0.14);
   
-    --svc-accent: #9aa7ff;
-    --svc-lav: #c4b5fd;
-    --svc-chip: rgba(154,167,255,0.14);
+    --svc-accent: var(--site-accent);
+    --svc-accent-muted: var(--site-accent-muted);
+    --svc-chip: var(--nav-accent-soft);
   }
 
   body{
@@ -65,7 +65,7 @@
     width: 7px;
     height: 7px;
     border-radius: 999px;
-    background: color-mix(in srgb, var(--svc-accent) 70%, var(--svc-lav) 30%);
+    background: color-mix(in srgb, var(--svc-accent) 70%, var(--svc-accent-muted) 30%);
     opacity: 0.9;
   }
   

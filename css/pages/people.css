@@ -19,9 +19,9 @@
   --open-muted: rgba(17,17,17,0.64);
   --open-border: rgba(17,17,17,0.10);
 
-  --open-accent: #2f3a8c;
-  --open-accent-2: #a78bfa;
-  --open-accent-soft: rgba(47,58,140,0.10);
+  --open-accent: var(--site-accent);
+  --open-accent-2: var(--site-accent-muted);
+  --open-accent-soft: var(--nav-accent-soft);
 
   --open-pill-bg: color-mix(in srgb, #fff 78%, var(--open-accent-2) 22%);
   --open-pill-fg: color-mix(in srgb, var(--open-fg) 72%, var(--open-accent) 28%);
@@ -34,8 +34,8 @@
   --text-fg: rgba(0,0,0,0.86);
   --muted-fg: rgba(0,0,0,0.58);
 
-  --accent: #3b4cc0;
-  --accent-soft: rgba(59,76,192,0.10);
+  --accent: var(--site-accent);
+  --accent-soft: var(--nav-accent-soft);
 
   --avatar-border: rgba(0, 0, 0, 0.15);
 }
@@ -55,14 +55,14 @@ body.dark-mode {
   --intern-bg: rgba(255,255,255,0.65);
 
   /* open / openings */
-  --open-card: #1b2030;
+  --open-card: #202b38;
   --open-fg: rgba(255,255,255,0.92);
   --open-muted: rgba(255,255,255,0.70);
   --open-border: rgba(255,255,255,0.14);
 
-  --open-accent: #9aa7ff;
-  --open-accent-2: #c4b5fd;
-  --open-accent-soft: rgba(154,167,255,0.18);
+  --open-accent: var(--site-accent);
+  --open-accent-2: var(--site-accent-muted);
+  --open-accent-soft: var(--nav-accent-soft);
 
   --open-pill-bg: color-mix(in srgb, var(--open-card) 68%, var(--open-accent-2) 32%);
   --open-pill-fg: color-mix(in srgb, var(--open-fg) 80%, var(--open-accent) 20%);
@@ -75,8 +75,8 @@ body.dark-mode {
   --text-fg: rgba(255,255,255,0.88);
   --muted-fg: rgba(255,255,255,0.62);
 
-  --accent: #9aa7ff;
-  --accent-soft: rgba(154,167,255,0.14);
+  --accent: var(--site-accent);
+  --accent-soft: var(--nav-accent-soft);
 
   --avatar-border: rgba(255, 255, 255, 0.25);
 }

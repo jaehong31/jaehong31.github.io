@@ -25,7 +25,7 @@
     font-size: 0.9em;
     font-weight: 600;
     color: #555;
-    background: #f1f2f6;
+    background: color-mix(in srgb, var(--site-accent-surface) 55%, var(--nav-bg));
     border-radius: 999px;
     padding: 4px 10px;
     text-align: center;
@@ -34,8 +34,8 @@
   
   /* highlight current / new */
   .teaching-term.is-new{
-    background: #dcd8ff;
-    color: #1f235c;
+    background: var(--site-accent-surface);
+    color: var(--site-accent);
   }
   
   /* description */
@@ -88,7 +88,7 @@
   }
   
   .dark-mode .teaching-term.is-new{
-    background: rgba(154,167,255,0.22);  /* matches --nav-accent-soft vibe */
+    background: var(--site-accent-surface);
     color: rgba(255,255,255,0.92);
   }
   

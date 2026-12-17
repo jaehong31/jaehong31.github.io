@@ -7,25 +7,20 @@
     --nav-muted: rgba(17,17,17,0.62);
     --nav-border: rgba(17,17,17,0.10);
   
-    /* gray base + indigo hint + tiny lavender */
-    --nav-accent: #2f3a8c;                 /* indigo blue */
-    --nav-accent-2: #a78bfa;               /* soft lavender */
-    --nav-accent-soft: rgba(47,58,140,0.10);
-
-    --purple-main: #7c6fd6;    /* muted lavender */
+    --nav-accent: var(--site-accent);
+    --nav-accent-2: var(--site-accent-muted);
+    --nav-accent-soft: color-mix(in srgb, var(--site-accent) 12%, transparent);
   }
   
   .dark-mode{
-    --nav-bg: #161a22;
+    --nav-bg: #18212a;
     --nav-fg: rgba(255,255,255,0.92);
     --nav-muted: rgba(255,255,255,0.72);
     --nav-border: rgba(255,255,255,0.14);
   
-    --nav-accent: #9aa7ff;                 /* softer indigo in dark */
-    --nav-accent-2: #c4b5fd;               /* lavender */
-    --nav-accent-soft: rgba(154,167,255,0.18);
-
-    --purple-main: #a79bff;
+    --nav-accent: var(--site-accent);
+    --nav-accent-2: var(--site-accent-muted);
+    --nav-accent-soft: color-mix(in srgb, var(--site-accent) 18%, transparent);
   }
   
   /* =========================
@@ -99,27 +94,17 @@ line-height: 1;
 font-weight: 620;
 letter-spacing: -0.015em;
 transform: translateY(-0.5px);
-color: color-mix(in srgb, var(--nav-fg) 92%, #6d5efc 8%);
+color: color-mix(in srgb, var(--nav-fg) 92%, var(--nav-accent) 8%);
 }
 
 .dark-mode .brand-name{
-color: color-mix(in srgb, var(--nav-fg) 90%, #9b8cff 10%);
+color: color-mix(in srgb, var(--nav-fg) 90%, var(--nav-accent) 10%);
 }      
 
-.navbar-brand:hover .brand-icon{
-    color: var(--purple-main);
-}
-
-.navbar-brand:hover .brand-name{
-    color: var(--purple-main);
-}
-
-.dark-mode .navbar-brand:hover .brand-icon{
-    color: var(--purple-main);
-}
-
+.navbar-brand:hover .brand-icon,
+.navbar-brand:hover .brand-name,
 .dark-mode .navbar-brand:hover .brand-name{
-    color: var(--purple-main);
+    color: var(--nav-accent);
 }
 
 .brand-icon,

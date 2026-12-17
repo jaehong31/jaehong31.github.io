@@ -42,9 +42,10 @@ function toggleAuthors(id, expand) {
   }
 
 function buildBibtex({ type, key, title, authorBib, venueFull, year, arxivId }) {
+    const bibTitle = title.replaceAll("&", "\\&").replaceAll("∞", "$\\infty$");
     if (type === "arxiv") {
         return `@article{${key},
-    title={${title}},
+    title={${bibTitle}},
     author={${authorBib}},
     journal={arXiv preprint arXiv:${arxivId}},
     year={${year}}
@@ -52,14 +53,14 @@ function buildBibtex({ type, key, title, authorBib, venueFull, year, arxivId }) 
     }
     if (type === "journal") {
       return `@article{${key},
-      title={${title}},
+      title={${bibTitle}},
       author={${authorBib}},
       journal={${venueFull}},
       year={${year}}
       }`;
     }
     return `@inproceedings{${key},
-    title={${title}},
+    title={${bibTitle}},
     author={${authorBib}},
     booktitle={${venueFull}},
     year={${year}}
@@ -135,11 +136,14 @@ function _addCard({
     }
 
     // meta line
+    const venueNoteHtml = venueNote === "(To appear)"
+      ? '<span class="venue-status">(To appear)</span>'
+      : escHtml(venueNote);
     const metaHtml =
       type === "arxiv"
 
         ? `<span class="arxiv">${hasArxivId ? `arXiv ${escHtml(arxiv_)}` : `Preprint ${escHtml(year_)}`}</span>`
-        : `<span class="venue">${escHtml(venue_)} ${escHtml(year_)} ${escHtml(venueNote)}</span>`;
+        : `<span class="venue">${escHtml(venue_)} ${escHtml(year_)} ${venueNoteHtml}</span>`;
 
     // bibtex
     const bib = buildBibtex({
