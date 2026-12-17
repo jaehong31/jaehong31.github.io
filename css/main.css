@@ -922,7 +922,7 @@ NEWS SECTION
 }
 
 .news-body{
-  color: var(--nav-muted);
+  color: color-mix(in srgb, var(--nav-fg) 90%, transparent);
   font-size: 14px;
   line-height: 1.55;
   margin-left: 6px;
