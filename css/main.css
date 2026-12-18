@@ -847,7 +847,7 @@ NEWS SECTION
 
 .news-item{
   display: grid;
-  grid-template-columns: 88px 1fr;
+  grid-template-columns: 88px minmax(0, 1fr);
   gap: 1px;
   align-items: start;
   padding: 4px 4px;
@@ -926,6 +926,7 @@ NEWS SECTION
   color: color-mix(in srgb, var(--nav-fg) 90%, transparent);
   font-size: 14px;
   line-height: 1.55;
+  overflow-wrap: anywhere;
   margin-left: 6px;
 }
 
@@ -1073,12 +1074,24 @@ NEWS SECTION
 
 @media (max-width: 960px){
   .news-item{
-    grid-template-columns: 1fr;
-    gap: 8px;
+    grid-template-columns: 64px minmax(0, 1fr);
+    column-gap: 8px;
   }
+
   .news-pill{
-    justify-content: flex-start;
+    width: 100%;
     min-width: 0;
+    padding: 3px 4px;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .news-body{
+    margin-left: 0;
+  }
+
+  .news-new-label{
+    background-color: color-mix(in srgb, var(--nav-fg) 20%, transparent);
   }
 }
 

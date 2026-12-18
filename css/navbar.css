@@ -119,7 +119,8 @@ transition: color 0.15s ease, opacity 0.15s ease;
 list-style: none;
 display: flex;
 align-items: center;
-gap: 18px;
+gap: clamp(22px, 2.2vw, 30px);
+line-height: 1.4;
 margin: 0 auto;
 padding: 0;
 }
@@ -247,6 +248,7 @@ outline-offset: 2px;
     border: 1px solid var(--nav-border);
     background: transparent;
     cursor: pointer;
+    color: var(--nav-fg);
     padding: 10px;
     transition:
         background 0.15s ease,
@@ -297,7 +299,7 @@ outline-offset: 2px;
       /* =========================
          Mobile behavior
          ========================= */
-      @media (max-width: 960px){
+      @media (max-width: 1024px){
         .navbar-inner{
           padding: 12px 16px;
         }
@@ -324,7 +326,10 @@ outline-offset: 2px;
           background: var(--nav-bg);
           border-bottom: 1px solid var(--nav-border);
           flex-direction: column;
-          gap: 10px;
+          align-items: stretch;
+          gap: 4px;
+          max-height: calc(100dvh - var(--navbar-height, 112px));
+          overflow-y: auto;
           z-index: 999;
         }
 
@@ -342,8 +347,11 @@ outline-offset: 2px;
         
       
         .navbar-menu .nav-link{
-          font-size: 18px;
-          padding: 10px 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          min-height: 44px;
+          padding: 8px 0;
         }
       
         .navbar-menu .nav-link::after{
@@ -353,6 +361,7 @@ outline-offset: 2px;
         /* keep right button on the bar */
         .navbar-right{
           margin-left: 0;
+          gap: 8px;
         }
       }
       

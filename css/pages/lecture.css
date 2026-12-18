@@ -60,15 +60,31 @@
     font-weight: 400;
   }
   
-  /* mobile */
-  @media (max-width: 768px){
-    .teaching-item{
-      grid-template-columns: 1fr;
-      gap: 4px;
+  @media (max-width: 991.98px){
+    .teaching-title{
+      margin-left: 0;
+      margin-bottom: 12px;
     }
-  
+
+    .teaching-item{
+      grid-template-columns: 82px minmax(0, 1fr);
+      align-items: start;
+      gap: 12px;
+      padding: 10px 0;
+    }
+
+    .teaching-item + .teaching-item{
+      border-top: 1px solid var(--nav-border);
+    }
+
     .teaching-term{
-      width: fit-content;
+      padding: 3px 4px;
+      font-size: 0.75rem;
+    }
+
+    .teaching-desc{
+      margin-left: 0;
+      overflow-wrap: anywhere;
     }
   }
 
